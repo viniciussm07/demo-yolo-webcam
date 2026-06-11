@@ -1,0 +1,27 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Modelos YOLO (baixados automaticamente na primeira execução)
+*.pt
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Cache pip / ferramentas
+.cache/
+pip-wheel-metadata/
+
+# Saídas do Ultralytics
+runs/
+
+# Temporários locais
+tmp/
+*.log
